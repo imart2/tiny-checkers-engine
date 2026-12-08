@@ -11,6 +11,17 @@ It talks to the trial env at `MAKEFUN_ENV_URL` only, searches to a
 fixed node count (never a clock, never randomness), and makes no model
 calls. Deterministic: the same positions always play the same moves.
 
+## Practice results
+
+`grade-local` on the kit's practice trials (driver process):
+
+- Source engine v4: Elo 1136, clock 117 s of the 360 s trial budget.
+- Packed `main.py` (3,707 bytes): Elo 1116, live 133.8 s, replay
+  matched byte-for-byte.
+
+Elo vs the house baseline checkers-lite is decided by the server's
+final grading, not by these practice numbers.
+
 ## License
 
 MIT — see `LICENSE`.
